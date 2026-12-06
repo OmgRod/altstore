@@ -4,6 +4,9 @@ import starlight from '@astrojs/starlight';
 
 // https://astro.build/config
 export default defineConfig({
+	redirects: {
+		'/index.json': 'https://apps.omgrod.me/altstore/index.json',
+	},
 	integrations: [
 		starlight({
 			title: 'OmgRod AltStore Source',
